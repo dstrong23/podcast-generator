@@ -1,0 +1,19 @@
+name: "Podcast Generator"
+author: "Dave Strong"
+description: "Generates feed for a podcast YAML file"
+runs:
+  using: "docker"
+  image: "Dockerfile"
+Branding:
+  icon: "git-branch"
+  color: "red"
+Inputs:
+  email:
+    description: The commiter's email address
+    required: true
+    default: ${{github.actor}}@localhost
+  name:
+    description: The commiter's name
+    required: trued
+    default: ${{github.actor}}
+    
