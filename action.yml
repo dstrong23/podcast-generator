@@ -4,10 +4,10 @@ description: "Generates feed for a podcast YAML file"
 runs:
   using: "docker"
   image: "Dockerfile"
-Branding:
+branding:
   icon: "git-branch"
   color: "red"
-Inputs:
+inputs:
   email:
     description: The commiter's email address
     required: true
