@@ -1,4 +1,4 @@
-name: "Podcast Generator"
+name: "dstrong23 Podcast Generator"
 author: "Dave Strong"
 description: "Generates feed for a podcast YAML file"
 runs:
